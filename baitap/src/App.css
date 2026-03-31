@@ -1,8 +1,8 @@
 body {
   font-family: "Lexend", sans-serif;
-  background-color: #fbf9e6; 
+  background-color: #EBF4F6; 
   margin: 0;
-  color: #3A6F43; 
+  color: #088395; 
   line-height: 1.6;
 }
 
@@ -10,7 +10,7 @@ h1{
   text-align: center;
   margin-top: 40px;
   margin-bottom: 10px;
-  color: #3A6F43; 
+  color: #088395; 
   font-weight: 800;
   font-size: 42px;
 }
@@ -37,14 +37,14 @@ h1{
 .user-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 15px 35px rgba(232, 134, 160, 0.2); 
-  border-color: #FDAAAA;
+  border-color: #7AB2B2;
 }
 
 .logo {
   width: 130px; 
   height: 130px;
   border-radius: 25px; 
-  border: 5px solid #3A6F43;
+  border: 5px solid #088395;
   object-fit: cover;
   margin-bottom: 20px;
   background-color: #eee;
@@ -53,18 +53,18 @@ h1{
 .user-card p {
   margin: 12px 0;
   font-size: 16px; 
-  color: #5a7d32;
+  color: #088395;
 }
 
 .user-card p b {
-  color: #EE6983; 
+  color: #09637E; 
 }
 
 button {
   margin-top: 20px;
   padding: 12px 30px;
   border-radius: 20px; 
-  background-color: #FDAAAA; 
+  background-color: #7AB2B2; 
   color: white;
   border: none;
   font-size: 16px;
@@ -74,5 +74,5 @@ button {
 }
 
 button:hover {
-  background-color: #3A6F43; 
+  background-color: #09637E; 
 }
